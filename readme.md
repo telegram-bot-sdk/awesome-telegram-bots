@@ -88,6 +88,7 @@ You can find a curated list of [Awesome Resources](https://telegram-bot-sdk.com/
 - [@BitnalEventsBot](https://t.me/BitnalEventsBot) - Cryptocurrencies events.
 - [@AOFXEventBot](https://t.me/AOFXEventBot) - Forex Finance News.
 - [@AlfaCapitalOPIFBot](https://t.me/AlfaCapitalOPIFBot) - AlfaCapital Unit Investment funds helper bot (RUS).
+- [@SharpWakeBot](https://t.me/SharpWakeBot) - Polymarket whale alerts with a public track record of each signal type.
 
 ### Games
 
